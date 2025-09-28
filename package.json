@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "commander": "^14.0.1"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}
